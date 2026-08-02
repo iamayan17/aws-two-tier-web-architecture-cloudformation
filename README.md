@@ -269,7 +269,7 @@ Cloud & DevOps Enthusiast
 
 GitHub: https://github.com/iamayan17
 
-LinkedIn: *(Add your LinkedIn profile here)*
+LinkedIn: 
 
 ---
 
